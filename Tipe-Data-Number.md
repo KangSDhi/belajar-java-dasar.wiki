@@ -1,5 +1,3 @@
-## Tipe Data Number
-
 ### Integer Number
 
 | Tipe Data |Min |Max|Size|Default|
