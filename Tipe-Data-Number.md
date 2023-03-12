@@ -33,5 +33,40 @@ float iniFloat = 10.12F;
 double iniDouble = 12.2424;
 ```
 
+### Kode : Literals
 
-[Git Commit](https://github.com/KangSDhi/belajar-java-dasar/commit/e0041e396abd5371860fb4e252f7a630db5d5a93)
+```java
+int decimalInt = 25;
+int hexInt = 0xA132B;
+int binInt = 0b01010101;
+```
+
+### Kode : Underscore
+```java
+long balance = 1_000_000_000_000L;
+int sum = 60_000_000;
+```
+### Konversi Tipe Data Number
+* Widening Casting (Otomatis) : byte->short->int->long->float->double
+* Narrowing Casting (Manual) : double->float->long->int->char->short->byte
+
+### Kode : Konversi Tipe Data Number
+
+```java
+byte iniByte = 10;
+short iniShort = iniByte;
+int iniInt = iniShort;
+long iniLong = iniInt;
+float iniFloat = iniLong;
+double iniDouble = iniFloat;
+
+float iniFloat2 = (float) iniDouble;
+long iniLong2 = (long) iniFloat2;
+int iniInt2 = (int) iniLong2;
+short iniShort2 = (short) iniInt2;
+```
+
+
+
+
+[Git Commit Reference](https://github.com/KangSDhi/belajar-java-dasar/commit/e0041e396abd5371860fb4e252f7a630db5d5a93)
